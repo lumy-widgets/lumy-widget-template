@@ -1,0 +1,35 @@
+{
+  "name": "Template Widget",
+  "description": "A template widget for Lumy platform - customize this for your own widget",
+  "version": "1.0.0",
+  "packageName": "io.lumy.widgets.template",
+  "className": "io.lumy.widgets.template.TemplateWidget",
+  "author": "Your Name",
+  "license": "MIT",
+  "category": "custom",
+  "thumbnailUrl": "",
+  "configSchema": {
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string",
+        "title": "Widget Title",
+        "default": "Hello Lumy"
+      },
+      "backgroundColor": {
+        "type": "string",
+        "title": "Background Color",
+        "format": "color",
+        "default": "#000000"
+      },
+      "textColor": {
+        "type": "string",
+        "title": "Text Color",
+        "format": "color",
+        "default": "#FFFFFF"
+      }
+    }
+  },
+  "requiredPermissions": []
+}
+
