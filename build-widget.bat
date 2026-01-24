@@ -83,7 +83,7 @@ echo      - Version: %WIDGET_VERSION%
 echo      - Package Name: [Your Package Name]
 echo      - Main Class: %WIDGET_CLASS%
 echo      - Configuration Schema (JSON): 
-echo        ^> Extract from widget-metadata.json^configSchema
+echo        ^> Extract from widget-metadata.json configSchema
 echo        ^> Or copy the configSchema section if exists
 echo   3. Select required permissions if needed
 echo   4. Optional: Upload thumbnail image

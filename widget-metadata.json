@@ -8,6 +8,7 @@
   "license": "MIT",
   "category": "custom",
   "thumbnailUrl": "",
+  "repoUrl": "https://github.com/lumy-signage/lumy-widget-template",
   "configSchema": {
     "type": "object",
     "properties": {
